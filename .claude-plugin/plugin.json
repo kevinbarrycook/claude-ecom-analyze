@@ -1,0 +1,14 @@
+{
+  "name": "ecom-analyze",
+  "version": "0.1.0",
+  "description": "Ecommerce audit skill for Claude Code. Runs triple-frame audits (Google SEO + AI citations + CRO) on blog posts, category pages, collection/brand pages, and product pages. Platform-agnostic \u2014 works from a URL.",
+  "author": "Kevin @ Optimum7",
+  "license": "MIT",
+  "homepage": "https://github.com/kevinbarrycook/claude-ecom-analyze",
+  "commands": [
+    "/ecom-analyze blog <url>",
+    "/ecom-analyze category <url>",
+    "/ecom-analyze collection <url>",
+    "/ecom-analyze product <url>"
+  ]
+}

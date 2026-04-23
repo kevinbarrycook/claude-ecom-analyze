@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case contributors add scoring scripts later)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node (same)
+node_modules/
+npm-debug.log
+
+# Local test outputs
+/test-output/
+/tmp/
+*.log
+
+# Packaging artifacts
+*.zip
+*.tar.gz
