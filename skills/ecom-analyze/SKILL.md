@@ -39,6 +39,18 @@ Every audit scores the same three pillars. The specific *signals* change per pag
 
 See `references/triple-frame.md` for the full philosophy and why each pillar gets weighted this way.
 
+## Scoring integrity rules
+
+These rules are mandatory. Violating them produces inconsistent reports.
+
+1. **The overall score equals the sum of the three pillar scores. No rounding mismatches.** If the pillars sum to 75.5, the overall score is 75.5 — not 76. If you round one, round all three. The header score and the score-breakdown table must match exactly.
+
+2. **Half-point scoring is allowed for partial passes.** If a check is between "clearly pass" and "clearly fail", award half the point value and document the reason in the detailed findings ("Meta description present but 130 chars — short of 140–155 target" → 1.5/2). Quarter-points are not allowed — whole or half only.
+
+3. **When a check is unknowable from available data, mark it N/A and redistribute the points.** If a page is heavily JS-rendered and a CRO check (e.g., "Product card completeness", "Filter usability") cannot be verified from the fetched HTML, do not guess. Mark the check `N/A (unknowable from fetched HTML — page is JS-rendered)` and redistribute those points proportionally across the verifiable checks in the same pillar so the pillar still totals its full weight. State clearly in the report that the pillar was scored against the verifiable subset.
+
+4. **The total must still be out of 100.** Pillars retain their weights (33/33/34) regardless of how many checks were N/A.
+
 ## Scoring bands
 
 | Band | Score | Meaning |

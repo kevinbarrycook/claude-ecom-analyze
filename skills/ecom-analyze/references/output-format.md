@@ -10,6 +10,18 @@ How to structure the final audit report.
 4. **Never pad.** If a page is genuinely good, the report should be short. Manufactured "areas for improvement" to look thorough is disrespectful to the user and to the work.
 5. **No fabrications.** If a signal can't be observed from the fetched URL, say so explicitly. Do not guess.
 
+## Scoring integrity rules
+
+These rules are mandatory and apply to every audit:
+
+1. **Overall score = sum of pillar scores.** No rounding mismatch between the header and the breakdown table. If the pillars sum to 75.5, the overall is 75.5 (not 76). Pick a precision and use it consistently.
+
+2. **Half-point scoring is allowed for partial passes.** A check between "clearly pass" and "clearly fail" earns half the point value, with the reason documented in the detailed findings (e.g., "Meta description present but 130 chars — short of 140–155 target → 1.5/2"). Quarter-points are not allowed — whole or half only.
+
+3. **Unknowable checks become N/A with redistribution.** When a check cannot be verified from the fetched data (e.g., the page is heavily JS-rendered and the CRO checks about product cards, filters, or mobile UI can't be assessed from the HTML), mark the check `N/A (unknowable from fetched HTML — page is JS-rendered)` in the detailed findings. Redistribute those points proportionally across the verifiable checks in the same pillar so the pillar still totals its full weight (33, 33, or 34). In the detailed-findings header for that pillar, note: "Scored against N verifiable checks of M total; X points redistributed."
+
+4. **The total is always out of 100.** Pillars retain 33/33/34 weights regardless of N/A redistribution within them.
+
 ## Structure
 
 Use `templates/audit-report.md` verbatim. It has these sections:

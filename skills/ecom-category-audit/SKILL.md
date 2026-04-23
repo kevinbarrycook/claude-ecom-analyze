@@ -98,6 +98,7 @@ Category-page CRO is about **narrowing friction** — getting a browser from "ma
 - Pagination canonicalizes every page to page 1 (deep-inventory products never get crawled)
 - No `BreadcrumbList` schema AND no visible breadcrumb
 - Products listed without prices visible on card
+- Product grid is entirely JavaScript-rendered with no server-rendered fallback (LLM crawlers like GPTBot, ClaudeBot, and PerplexityBot largely don't execute JavaScript — a JS-only grid is invisible to them, which makes the page un-citable regardless of other signals)
 - Page content reads as fully AI-generated (heavy em-dash use, multiple tropes from `../ecom-analyze/references/ai-content-smell-test.md`, uniform rhythm, predictable tri-colon structure) — automatic cap at 70 regardless of other scores
 
 ## Reference docs to load if needed

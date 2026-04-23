@@ -104,6 +104,7 @@ Collection-page CRO is about **intent alignment** — a shopper landing on "Gift
 - Fewer than 4 products in the collection (too thin to justify a page)
 - Narrative copy is generic marketing language with no concrete claims (LLMs won't cite, Google sees thin content)
 - No link back to parent category or main shop
+- Product grid is entirely JavaScript-rendered with no server-rendered fallback (LLM crawlers like GPTBot, ClaudeBot, and PerplexityBot largely don't execute JavaScript — a JS-only grid is invisible to them, which makes the page un-citable regardless of other signals)
 - Page content reads as fully AI-generated (heavy em-dash use, multiple tropes from `../ecom-analyze/references/ai-content-smell-test.md`, uniform rhythm, predictable tri-colon structure) — automatic cap at 70 regardless of other scores
 
 ## Reference docs to load if needed

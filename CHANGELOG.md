@@ -2,6 +2,25 @@
 
 All notable changes to ecom-analyze will be documented in this file.
 
+## [0.1.1] - 2026-04-23
+
+Tuning release based on first real-world audit runs.
+
+### Added
+
+- **Scoring integrity rules** in the main orchestrator SKILL.md and output-format reference:
+  - Overall score must equal the sum of the three pillar scores (no rounding mismatches between header and table)
+  - Half-point scoring is officially allowed for partial passes, documented in findings
+  - Unknowable checks are marked N/A with points redistributed across verifiable checks in the same pillar
+- **New critical defect on category and collection audits:** "Product grid is entirely JavaScript-rendered with no server-rendered fallback" — auto-caps the score at 70, because LLM crawlers largely don't execute JavaScript and a JS-only grid is invisible to them
+
+### Changed
+
+- `skills/ecom-analyze/SKILL.md` — added "Scoring integrity rules" section
+- `skills/ecom-analyze/references/output-format.md` — added matching scoring integrity section
+- `skills/ecom-category-audit/SKILL.md` — added JS-only grid to red flags
+- `skills/ecom-collection-audit/SKILL.md` — added JS-only grid to red flags
+
 ## [0.1.0] - 2026-04-23
 
 Initial release.
